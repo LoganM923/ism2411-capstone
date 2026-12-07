@@ -8,6 +8,8 @@ Business Questions:
 1. Which product category generates the most revenue?
 2. Which region has the highest sales?
 3. Which months have the strongest sales?
+
+AI Disclosure: I used ChatGPT to help me understand how to make the charts.
 """
 
 import os
