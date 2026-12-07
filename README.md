@@ -1,4 +1,4 @@
-ISM2411 Capstone — Retail Store Sales Analysis
+## ISM2411 Capstone — Retail Store Sales Analysis
 
 [![Capstone video]
 
